@@ -4,9 +4,9 @@ A source-linked, machine-readable collection of free tiers, trial credits, limit
 
 The data is published by [AI Plug](https://aiplug.work/en/deals), a self-hosted multi-provider LLM API relay. The [Chinese deals page](https://aiplug.work/deals) shows the same collection. Every entry carries a `source_url` and a `verified_at` date, so each claim can be checked against its source and its freshness is explicit.
 
-**Dataset generated:** `2026-12-16`<br>
-**Status cutoff:** `2026-12-16` (derived from `generated_at`)<br>
-**Entries:** 67 live, 9 expired
+**Dataset generated:** `2026-12-17`<br>
+**Status cutoff:** `2026-12-17` (derived from `generated_at`)<br>
+**Entries:** 66 live, 10 expired
 
 ## Live deals
 
@@ -14,7 +14,6 @@ Dated offers are ordered by the soonest expiry, followed by offers with no annou
 
 | Offer | Provider | Kind | Limits / credit | Expires | Coding-ready | Verified | Evidence |
 |---|---|---|---|---|:---:|---|---|
-| **Meta: Muse Ember 1.1 — Limited-Time Free Access**<br><sub>OpenRouter offers Meta Muse Ember 1.1 free for a limited time for coding and agent tasks, with tool calling and a 1,048,576-token context; expiry is 2026-12-16.</sub> | OpenRouter | `time-limited` | — | 2026-12-16 | Yes | 2026-12-16 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **Dots Studio: Dots3-Note Preview (Free)**<br><sub>Free on OpenRouter through 2026-12-31, with a 512,000-token context window and text and image input.</sub> | OpenRouter | `time-limited` | — | 2026-12-31 | No | 2026-11-24 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **Union Alpha (free)**<br><sub>Permanently free on OpenRouter with 262K context, text and image input.</sub> | OpenRouter | `time-limited` | — | 2098-12-31 | Yes | 2026-09-17 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **Cerebras $5 trial credit**<br><sub>New accounts receive $5 in trial credit, usable across all Cerebras models.</sub> | Cerebras Inference | `trial-credit` | $5.0 credit | No announced end date | No | 2026-08-31 | [Source](<https://www.cerebras.ai/pricing>) |
@@ -88,6 +87,7 @@ Expired entries remain available as a record of previously verified offers.
 
 | Offer | Provider | Kind | Expired | Evidence |
 |---|---|---|---|---|
+| **Meta: Muse Ember 1.1 — Limited-Time Free Access** | OpenRouter | `time-limited` | 2026-12-16 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **LiquidAI: LFM2.5-2.6B (free)** | OpenRouter | `time-limited` | 2026-11-13 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **Thinking Machines: Inkling (Free)** | OpenRouter | `time-limited` | 2026-11-04 | [Source](<https://openrouter.ai/api/v1/models>) |
 | **Thinking Machines: Inkling Small (Free)** | OpenRouter | `time-limited` | 2026-11-04 | [Source](<https://openrouter.ai/api/v1/models>) |
