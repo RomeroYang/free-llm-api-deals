@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "entries": [
     {
       "id": "opencode-zen-gpt-5.6-sol-half-price",
@@ -239,7 +239,8 @@
         "free",
         "openrouter"
       ],
-      "coding": true
+      "coding": true,
+      "stale": true
     },
     {
       "title": "Dots Studio: Dots3-Note Preview（免费）",
