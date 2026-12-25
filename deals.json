@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "entries": [
     {
       "id": "opencode-zen-gpt-5.6-sol-half-price",
@@ -809,16 +809,16 @@
       "stale": true
     },
     {
-      "title": "Google Gemma 4 26B A4B IT：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用指令微调模型 Gemma 4 26B A4B IT，支持文本、图像和视频输入。",
-      "title_en": "Google Gemma 4 26B A4B IT: Free on OpenRouter",
-      "summary_en": "Use the instruction-tuned Gemma 4 26B A4B IT for free on OpenRouter with text, image, and video input.",
+      "title": "Google: Gemma 4 26B A4B（免费）",
+      "summary": "OpenRouter 免费多模态指令模型支持工具调用和 262,144 token 上下文，输出文本。",
+      "title_en": "Google: Gemma 4 26B A4B (Free)",
+      "summary_en": "OpenRouter’s free multimodal instruction model returns text and supports tool calling and a 262,144-token context.",
       "id": "openrouter-google-gemma-4-26b-a4b-it-free-free",
       "kind": "always-free",
       "model": "google/gemma-4-26b-a4b-it:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -833,16 +833,16 @@
       "stale": true
     },
     {
-      "title": "Google Gemma 4 31B Instruct：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用 Gemma 4 31B Instruct，支持推理模式和工具调用。",
-      "title_en": "Google Gemma 4 31B Instruct: Free on OpenRouter",
-      "summary_en": "Use Gemma 4 31B Instruct for free on OpenRouter, with a reasoning mode and tool-calling support.",
+      "title": "Google: Gemma 4 31B（免费）",
+      "summary": "OpenRouter 免费多模态指令模型支持可配置的推理模式、工具调用和 262,144 token 上下文。",
+      "title_en": "Google: Gemma 4 31B (Free)",
+      "summary_en": "OpenRouter’s free multimodal instruction model supports configurable reasoning, tool calling, and a 262,144-token context.",
       "id": "openrouter-google-gemma-4-31b-it-free-free",
       "kind": "always-free",
       "model": "google/gemma-4-31b-it:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -984,16 +984,16 @@
       "stale": true
     },
     {
-      "title": "LiquidAI LFM3-1.7B：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向智能体的 LFM3-1.7B，支持工具调用和结构化输出。",
-      "title_en": "LiquidAI LFM3-1.7B: Free on OpenRouter",
-      "summary_en": "Use the agent-oriented LFM3-1.7B for free on OpenRouter, with tool calling and structured outputs.",
+      "title": "LiquidAI: LFM3-1.7B（免费）",
+      "summary": "OpenRouter 免费文本模型面向智能体，支持工具调用、结构化输出和 262,144 token 上下文。",
+      "title_en": "LiquidAI: LFM3-1.7B (Free)",
+      "summary_en": "OpenRouter’s free text model is tuned for agents and supports tool calling, structured outputs, and a 262,144-token context.",
       "id": "openrouter-liquid-lfm-3-1-7b-free-free",
       "kind": "always-free",
       "model": "liquid/lfm-3-1.7b:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -1115,30 +1115,6 @@
       "stale": true
     },
     {
-      "title": "NVIDIA Nemotron 3 Nano Omni：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向感知与上下文处理的 Nemotron 3 Nano Omni，支持文本、图像、音频和视频输入。",
-      "title_en": "NVIDIA Nemotron 3 Nano Omni: Free on OpenRouter",
-      "summary_en": "Use Nemotron 3 Nano Omni for free on OpenRouter as a perception and context sub-agent with text, image, audio, and video input.",
-      "id": "openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free-free",
-      "kind": "always-free",
-      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "provider": "OpenRouter",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
-      "expires_at": null,
-      "rpm": null,
-      "rpd": null,
-      "credit_usd": null,
-      "card_needed": false,
-      "openai_compatible": true,
-      "tags": [
-        "free",
-        "openrouter"
-      ],
-      "coding": true,
-      "stale": true
-    },
-    {
       "id": "nvidia-direct-nemotron-3-ultra-free",
       "title": "NVIDIA Nemotron 3 Ultra 550B (免费端点)",
       "title_en": "NVIDIA Nemotron 3 Ultra 550B (free endpoint)",
@@ -1164,78 +1140,6 @@
         "1m-context",
         "code"
       ],
-      "stale": true
-    },
-    {
-      "title": "NVIDIA Nemotron 3 Ultra：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向推理与编排任务的 Nemotron 3 Ultra。",
-      "title_en": "NVIDIA Nemotron 3 Ultra: Free on OpenRouter",
-      "summary_en": "Use Nemotron 3 Ultra, a reasoning and orchestration model, for free on OpenRouter.",
-      "id": "openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-free",
-      "kind": "always-free",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "provider": "OpenRouter",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
-      "expires_at": null,
-      "rpm": null,
-      "rpd": null,
-      "credit_usd": null,
-      "card_needed": false,
-      "openai_compatible": true,
-      "tags": [
-        "free",
-        "openrouter"
-      ],
-      "coding": true,
-      "stale": true
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Lightning：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向高吞吐量智能体工作负载的 Nemotron 3.5 Lightning。",
-      "title_en": "NVIDIA Nemotron 3.5 Lightning: Free on OpenRouter",
-      "summary_en": "Use Nemotron 3.5 Lightning, suited to high-throughput agentic workloads, for free on OpenRouter.",
-      "id": "openrouter-nvidia-nemotron-3-5-lightning-free-free",
-      "kind": "always-free",
-      "model": "nvidia/nemotron-3.5-lightning:free",
-      "provider": "OpenRouter",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
-      "expires_at": null,
-      "rpm": null,
-      "rpd": null,
-      "credit_usd": null,
-      "card_needed": false,
-      "openai_compatible": true,
-      "tags": [
-        "free",
-        "openrouter"
-      ],
-      "coding": true,
-      "stale": true
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Super VL：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用 Nemotron 3.5 Super VL，可输入文本、图像和视频并输出文本。",
-      "title_en": "NVIDIA Nemotron 3.5 Super VL: Free on OpenRouter",
-      "summary_en": "Use Nemotron 3.5 Super VL for free on OpenRouter with text, image, and video input and text output.",
-      "id": "openrouter-nvidia-nemotron-3-5-super-vl-free-free",
-      "kind": "always-free",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "provider": "OpenRouter",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
-      "expires_at": null,
-      "rpm": null,
-      "rpd": null,
-      "credit_usd": null,
-      "card_needed": false,
-      "openai_compatible": true,
-      "tags": [
-        "free",
-        "openrouter"
-      ],
-      "coding": true,
       "stale": true
     },
     {
@@ -1265,6 +1169,30 @@
       "stale": true
     },
     {
+      "title": "NVIDIA: Nemotron 3 Nano Omni（免费）",
+      "summary": "OpenRouter 免费多模态感知模型接受文本、图像、音频和视频输入，输出文本，支持 256,000 token 上下文。",
+      "title_en": "NVIDIA: Nemotron 3 Nano Omni (Free)",
+      "summary_en": "OpenRouter’s free perception model accepts text, images, audio, and video, returns text, and supports a 256,000-token context.",
+      "id": "openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free-free",
+      "kind": "always-free",
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true,
+      "stale": true
+    },
+    {
       "title": "NVIDIA: Nemotron 3 Super（免费）",
       "summary": "OpenRouter 永久免费，支持 262144 上下文、工具调用和文本输入输出，面向复杂多代理应用。",
       "title_en": "NVIDIA: Nemotron 3 Super (free)",
@@ -1275,6 +1203,30 @@
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
       "verified_at": "2026-10-27",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true,
+      "stale": true
+    },
+    {
+      "title": "NVIDIA: Nemotron 3 Ultra（免费）",
+      "summary": "OpenRouter 免费文本模型面向推理和任务编排，支持工具调用和 1,000,000 token 上下文。",
+      "title_en": "NVIDIA: Nemotron 3 Ultra (Free)",
+      "summary_en": "OpenRouter’s free text model is designed for reasoning and orchestration and supports tool calling and a 1,000,000-token context.",
+      "id": "openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-free",
+      "kind": "always-free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -1310,6 +1262,54 @@
         "openrouter"
       ],
       "coding": false,
+      "stale": true
+    },
+    {
+      "title": "NVIDIA: Nemotron 3.5 Lightning（免费）",
+      "summary": "OpenRouter 免费文本模型适用于高吞吐量智能体任务，支持工具调用和 1,000,000 token 上下文。",
+      "title_en": "NVIDIA: Nemotron 3.5 Lightning (Free)",
+      "summary_en": "OpenRouter’s free text model is suited to high-throughput agent workloads and supports tool calling and a 1,000,000-token context.",
+      "id": "openrouter-nvidia-nemotron-3-5-lightning-free-free",
+      "kind": "always-free",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true,
+      "stale": true
+    },
+    {
+      "title": "NVIDIA: Nemotron 3.5 Super VL（免费）",
+      "summary": "OpenRouter 免费多模态模型接受文本、图像和视频输入，输出文本，支持 1,000,000 token 上下文。",
+      "title_en": "NVIDIA: Nemotron 3.5 Super VL (Free)",
+      "summary_en": "OpenRouter’s free multimodal model accepts text, images, and video, returns text, and supports a 1,000,000-token context.",
+      "id": "openrouter-nvidia-nemotron-3-5-super-vl-free-free",
+      "kind": "always-free",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true,
       "stale": true
     },
     {
@@ -1422,15 +1422,15 @@
     },
     {
       "title": "Particle AI: Particle-1（免费）",
-      "summary": "OpenRouter 永久免费，支持 1048576 context 和 text+image->text，面向智能体编程与软件工程。",
-      "title_en": "Particle AI: Particle-1 (free)",
-      "summary_en": "Free on OpenRouter with 1048576 context and text+image->text, positioned for agentic coding and software engineering.",
+      "summary": "OpenRouter 免费编程模型接受文本和图像输入、输出文本，支持工具调用和 1,048,576 token 上下文。",
+      "title_en": "Particle AI: Particle-1 (Free)",
+      "summary_en": "OpenRouter’s free coding model accepts text and images, returns text, and supports tool calling and a 1,048,576-token context.",
       "id": "openrouter-particle-ai-particle-1-free-free",
       "kind": "always-free",
       "model": "particle-ai/particle-1:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-11-27",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -1471,6 +1471,29 @@
         "code"
       ],
       "stale": true
+    },
+    {
+      "title": "Prime Intellect: INTELLECT-4（免费）",
+      "summary": "OpenRouter 免费版本面向长程智能体任务，支持工具调用和 1,048,576 token 上下文。",
+      "title_en": "Prime Intellect: INTELLECT-4 (Free)",
+      "summary_en": "OpenRouter’s free variant is designed for long-running agent tasks and supports tool calling and a 1,048,576-token context.",
+      "id": "openrouter-prime-intellect-intellect-4-free-free",
+      "kind": "always-free",
+      "model": "prime-intellect/intellect-4:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true
     },
     {
       "id": "groq-qwen3-27b-free",
@@ -1522,16 +1545,16 @@
       "stale": true
     },
     {
-      "title": "Recursive Flint 1.1：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向编程智能体的 Flint 1.1，支持工具调用。",
-      "title_en": "Recursive Flint 1.1: Free on OpenRouter",
-      "summary_en": "Use Flint 1.1, a model built for coding agents with tool-calling support, for free on OpenRouter.",
+      "title": "Recursive: Flint 1.1（免费）",
+      "summary": "OpenRouter 免费版本面向编程智能体，支持多轮工具调用和 262,144 token 上下文。",
+      "title_en": "Recursive: Flint 1.1 (Free)",
+      "summary_en": "OpenRouter’s free variant is built for coding agents and supports multi-turn tool use and a 262,144-token context.",
       "id": "openrouter-recursive-flint-v1-1-free-free",
       "kind": "always-free",
       "model": "recursive/flint-v1.1:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -1592,16 +1615,16 @@
       "coding": true
     },
     {
-      "title": "ScaleDown Toolcall：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用 ScaleDown Toolcall；该模型仅返回所提供的工具调用，不生成文本内容。",
-      "title_en": "ScaleDown Toolcall: Free on OpenRouter",
-      "summary_en": "Use ScaleDown Toolcall for free on OpenRouter; it returns calls to supplied tools rather than text content.",
+      "title": "ScaleDown: Toolcall（免费）",
+      "summary": "OpenRouter 免费版本仅返回对所提供工具的调用，不生成自由文本，支持 1,000,000 token 上下文。",
+      "title_en": "ScaleDown: Toolcall (Free)",
+      "summary_en": "OpenRouter’s free variant only returns calls to supplied tools, not free-form text, and supports a 1,000,000-token context.",
       "id": "openrouter-scaledown-toolcall-free-free",
       "kind": "always-free",
       "model": "scaledown/toolcall:free",
       "provider": "OpenRouter",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
+      "verified_at": "2026-12-25",
       "expires_at": null,
       "rpm": null,
       "rpd": null,
@@ -1743,29 +1766,6 @@
       "stale": true
     },
     {
-      "title": "Z.ai GLM-5.3：OpenRouter 免费使用",
-      "summary": "通过 OpenRouter 免费使用面向软件工程和长期智能体任务的 GLM-5.3。",
-      "title_en": "Z.ai GLM-5.3: Free on OpenRouter",
-      "summary_en": "Use GLM-5.3, a reasoning model built for software engineering and long-horizon agent tasks, for free on OpenRouter.",
-      "id": "openrouter-z-ai-glm-5-3-free-free",
-      "kind": "always-free",
-      "model": "z-ai/glm-5.3:free",
-      "provider": "OpenRouter",
-      "source_url": "https://openrouter.ai/api/v1/models",
-      "verified_at": "2026-12-19",
-      "expires_at": null,
-      "rpm": null,
-      "rpd": null,
-      "credit_usd": null,
-      "card_needed": false,
-      "openai_compatible": true,
-      "tags": [
-        "free",
-        "openrouter"
-      ],
-      "coding": true
-    },
-    {
       "title": "Z.ai: GLM 5.2 (免费)",
       "summary": "OpenRouter 永久免费,32768 token 上下文,长范围 agent 工作流和项目级工程",
       "title_en": "Z.ai: GLM 5.2 (free)",
@@ -1788,6 +1788,29 @@
       ],
       "coding": false,
       "stale": true
+    },
+    {
+      "title": "Z.ai: GLM 5.3（免费）",
+      "summary": "OpenRouter 免费推理模型面向复杂软件工程任务，支持工具调用和 1,048,576 token 上下文。",
+      "title_en": "Z.ai: GLM 5.3 (Free)",
+      "summary_en": "OpenRouter’s free reasoning model is designed for complex software engineering and supports tool calling and a 1,048,576-token context.",
+      "id": "openrouter-z-ai-glm-5-3-free-free",
+      "kind": "always-free",
+      "model": "z-ai/glm-5.3:free",
+      "provider": "OpenRouter",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "verified_at": "2026-12-25",
+      "expires_at": null,
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": false,
+      "openai_compatible": true,
+      "tags": [
+        "free",
+        "openrouter"
+      ],
+      "coding": true
     },
     {
       "title": "inclusionAI Ling 3.0 Flash Sante：OpenRouter 免费使用",
