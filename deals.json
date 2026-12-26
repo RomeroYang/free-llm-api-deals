@@ -1931,6 +1931,31 @@
       ],
       "coding": true,
       "stale": true
+    },
+    {
+      "id": "martllm-deepseek-v4-1-flash-below-list",
+      "title": "DeepSeek V4.1 Flash 低于标价 93.1%",
+      "title_en": "DeepSeek V4.1 Flash priced 93.1% below list",
+      "summary": "MartLLM 过去 7 天 DeepSeek V4.1 Flash 的买家平均价为每百万输入 token $0.020756,标价 $0.30。预付,无免费额度。",
+      "summary_en": "Buyers paid MartLLM an average of $0.020756 per million input tokens for DeepSeek V4.1 Flash over the last 7 days, against a $0.30 list price. Prepaid, with no free allowance.",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "MartLLM",
+      "kind": "price-cut",
+      "rpm": null,
+      "rpd": null,
+      "credit_usd": null,
+      "card_needed": true,
+      "openai_compatible": true,
+      "coding": true,
+      "verified_at": "2026-12-26",
+      "expires_at": null,
+      "source_url": "https://martllm.com/models/deepseek/deepseek-v4.1-flash-1017",
+      "tags": [
+        "discount",
+        "martllm",
+        "deepseek"
+      ],
+      "stale": false
     }
   ]
 }

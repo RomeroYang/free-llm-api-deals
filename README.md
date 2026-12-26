@@ -6,7 +6,7 @@ The data is published by [AI Plug](https://aiplug.work/en/deals), a self-hosted 
 
 **Dataset generated:** `2026-12-26`<br>
 **Status cutoff:** `2026-12-26` (derived from `generated_at`)<br>
-**Entries:** 67 live, 10 expired
+**Entries:** 68 live, 10 expired
 
 ## Live deals
 
@@ -33,6 +33,7 @@ Dated offers are ordered by the soonest expiry, followed by offers with no annou
 | **Qwen 3 27B (free tier)**<br><sub>Groq free tier: 30 RPM / 1K RPD / 8K TPM / 200K TPD.</sub> | Groq | `free-tier` | 30 RPM, 1000 RPD | No announced end date | Yes | 2026-08-31 | [Source](<https://console.groq.com/docs/rate-limits>) |
 | **Whisper Large v3 (free tier)**<br><sub>Groq free tier: 20 RPM / 2K RPD, 7.2K audio seconds per minute.</sub> | Groq | `free-tier` | 20 RPM, 2000 RPD | No announced end date | No | 2026-08-31 | [Source](<https://console.groq.com/docs/rate-limits>) |
 | **Hugging Face Inference Providers monthly free credits**<br><sub>Free users receive $0.10 monthly; PRO users receive $2.00 monthly, usable across all providers.</sub> | Hugging Face Inference Providers | `free-tier` | $0.1 credit | No announced end date | No | 2026-08-31 | [Source](<https://huggingface.co/docs/api-inference/pricing>) |
+| **DeepSeek V4.1 Flash priced 93.1% below list**<br><sub>Buyers paid MartLLM an average of $0.020756 per million input tokens for DeepSeek V4.1 Flash over the last 7 days, against a $0.30 list price. Prepaid, with no free allowance.</sub> | MartLLM | `price-cut` | — | No announced end date | Yes | 2026-12-26 | [Source](<https://martllm.com/models/deepseek/deepseek-v4.1-flash-1017>) |
 | **DeepSeek V4 Pro (free endpoint)**<br><sub>Direct NVIDIA free endpoint, 1M-token context, MoE, positioned for coding and agentic use.</sub> | NVIDIA (integrate.api.nvidia.com) | `free-tier` | 40 RPM, 10000 RPD | No announced end date | Yes | 2026-08-31 | [Source](<https://build.nvidia.com/deepseek-ai/deepseek-v4-pro-0813>) |
 | **OpenAI GPT OSS 120B (free endpoint)**<br><sub>Direct NVIDIA free endpoint, OpenAI open weights, supports tool calling.</sub> | NVIDIA (integrate.api.nvidia.com) | `free-tier` | 40 RPM, 10000 RPD | No announced end date | Yes | 2026-08-31 | [Source](<https://build.nvidia.com/openai/gpt-oss-120b>) |
 | **OpenAI GPT OSS 20B (free endpoint)**<br><sub>Direct NVIDIA free endpoint, compact OpenAI open-weights model, supports tool calling.</sub> | NVIDIA (integrate.api.nvidia.com) | `free-tier` | 40 RPM, 10000 RPD | No announced end date | Yes | 2026-08-31 | [Source](<https://build.nvidia.com/openai/gpt-oss-20b>) |
